@@ -83,5 +83,9 @@ Keys only change how data is found, never the data. Each table is changed in one
 Uninstalling removes the plugin's options but keeps the keys (they keep working without the plugin). To restore the standard keys, run `wp lean-db-indexes disable --all` (or Revert per table) before uninstalling.
 
 ## Changelog
+### 1.1.0
+* Settings link on the Plugins screen.
+* Translations for 17 locales.
+
 ### 1.0.0
 * First release.

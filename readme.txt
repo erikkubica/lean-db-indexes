@@ -4,7 +4,7 @@ Tags: database, performance, index, mysql, woocommerce
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,10 @@ Keys only change how data is found, never the data. Each table is changed in one
 Uninstalling removes the plugin's options but keeps the keys (they keep working without the plugin). To restore the standard keys, run `wp lean-db-indexes disable --all` (or Revert per table) before uninstalling.
 
 == Changelog ==
+
+= 1.1.0 =
+* Settings link on the Plugins screen.
+* Translations for 17 locales.
 
 = 1.0.0 =
 * First release.

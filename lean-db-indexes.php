@@ -3,7 +3,7 @@
  * Plugin Name:       Lean DB Indexes
  * Plugin URI:        https://github.com/erikkubica/lean-db-indexes
  * Description:       Adds high-performance keys to the WordPress and WooCommerce meta, posts, options, users and comments tables. Status, enable and revert per table, WP-CLI, survives core database upgrades.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Erik Kubica NetLime
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LEAN_DB_INDEXES_VERSION', '1.0.0' );
+define( 'LEAN_DB_INDEXES_VERSION', '1.1.0' );
 
 require_once __DIR__ . '/includes/definitions.php';
 require_once __DIR__ . '/includes/class-indexer.php';

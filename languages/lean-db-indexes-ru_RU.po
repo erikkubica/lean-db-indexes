@@ -1,0 +1,173 @@
+# Copyright (C) 2026 Erik Kubica NetLime
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lean DB Indexes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-db-indexes/issues\n"
+"Last-Translator: Erik Kubica NetLime\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-19T18:20:41+01:00\n"
+"PO-Revision-Date: 2026-12-19 12:00+0100\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"X-Domain: lean-db-indexes\n"
+
+#. Plugin Name of the plugin
+#: lean-db-indexes.php:3
+msgid "Lean DB Indexes"
+msgstr "Lean DB Indexes"
+
+#. Plugin URI of the plugin
+#: lean-db-indexes.php:4
+msgid "https://github.com/erikkubica/lean-db-indexes"
+msgstr "https://github.com/erikkubica/lean-db-indexes"
+
+#. Description of the plugin
+#: lean-db-indexes.php:5
+msgid "Adds high-performance keys to the WordPress and WooCommerce meta, posts, options, users and comments tables. Status, enable and revert per table, WP-CLI, survives core database upgrades."
+msgstr "Добавляет высокопроизводительные индексы в таблицы метаданных, записей, опций, пользователей и комментариев WordPress и WooCommerce. Статус, включение и откат для каждой таблицы, WP-CLI, сохраняется после обновлений базы данных ядра."
+
+#. Author of the plugin
+#: lean-db-indexes.php:9
+msgid "Erik Kubica NetLime"
+msgstr "Erik Kubica NetLime"
+
+#. Author URI of the plugin
+#: lean-db-indexes.php:10
+msgid "https://erik-kubica.dev"
+msgstr "https://erik-kubica.dev"
+
+#: includes/class-admin.php:27
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/class-admin.php:35
+#: includes/class-admin.php:139
+#: includes/class-admin.php:216
+msgid "Database indexes"
+msgstr "Индексы базы данных"
+
+#: includes/class-admin.php:46
+msgid "High-performance"
+msgstr "Высокопроизводительные"
+
+#: includes/class-admin.php:47
+msgid "WordPress standard"
+msgstr "Стандарт WordPress"
+
+#: includes/class-admin.php:48
+msgid "Custom / partial"
+msgstr "Пользовательские / частичные"
+
+#: includes/class-admin.php:72
+msgid "Sorry, you are not allowed to do that."
+msgstr "Извините, вам не разрешено это делать."
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:106
+#, php-format
+msgid "High-performance keys added in %s s."
+msgstr "Высокопроизводительные индексы добавлены за %s с."
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:108
+#, php-format
+msgid "Reverted to the standard keys in %s s."
+msgstr "Стандартные индексы восстановлены за %s с."
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:110
+#, php-format
+msgid "Converted to InnoDB / DYNAMIC in %s s."
+msgstr "Преобразовано в InnoDB / DYNAMIC за %s с."
+
+#. translators: %s: table names.
+#: includes/class-admin.php:124
+#, php-format
+msgid "Nothing to change: %s"
+msgstr "Нечего изменять: %s"
+
+#: includes/class-admin.php:142
+msgid "High-performance keys make meta, option and post lookups use better indexes. Each change runs as one ALTER TABLE per table and can be reverted to the WordPress standard keys at any time. Keys added by other plugins are left alone."
+msgstr "Высокопроизводительные индексы позволяют запросам к метаданным, опциям и записям использовать более эффективные индексы. Каждое изменение выполняется одним ALTER TABLE на таблицу, и его в любой момент можно откатить к стандартным индексам WordPress. Индексы, добавленные другими плагинами, не затрагиваются."
+
+#: includes/class-admin.php:146
+msgid "Enable all"
+msgstr "Включить все"
+
+#: includes/class-admin.php:150
+msgid "Table"
+msgstr "Таблица"
+
+#: includes/class-admin.php:151
+msgid "Rows"
+msgstr "Строки"
+
+#: includes/class-admin.php:152
+msgid "Size"
+msgstr "Размер"
+
+#: includes/class-admin.php:153
+msgid "Engine / format"
+msgstr "Движок / формат"
+
+#: includes/class-admin.php:154
+msgid "Keys"
+msgstr "Индексы"
+
+#: includes/class-admin.php:155
+msgid "Action"
+msgstr "Действие"
+
+#: includes/class-admin.php:168
+msgid "Existing keys recognised, no change was needed."
+msgstr "Существующие индексы распознаны, изменения не потребовались."
+
+#: includes/class-admin.php:170
+msgid "Current keys"
+msgstr "Текущие индексы"
+
+#: includes/class-admin.php:179
+msgid "Upgrade to InnoDB / DYNAMIC"
+msgstr "Перевести на InnoDB / DYNAMIC"
+
+#: includes/class-admin.php:181
+msgid "Revert to standard"
+msgstr "Вернуть стандартные"
+
+#: includes/class-admin.php:183
+msgid "Enable"
+msgstr "Включить"
+
+#. translators: %s: WP-CLI command.
+#: includes/class-admin.php:187
+#, php-format
+msgid "Large table: the change may take several minutes. Consider running %s instead."
+msgstr "Большая таблица: изменение может занять несколько минут. Лучше выполните %s."
+
+#. translators: %s: database server version.
+#: includes/class-indexer.php:183
+#, php-format
+msgid "High-performance keys need MySQL 5.7+ or MariaDB 10.3+ (this server: %s)."
+msgstr "Для высокопроизводительных индексов нужен MySQL 5.7+ или MariaDB 10.3+ (на этом сервере: %s)."
+
+#. translators: 1: storage engine, 2: row format.
+#: includes/class-indexer.php:187
+#, php-format
+msgid "The table uses %1$s / %2$s. High-performance keys need InnoDB with the DYNAMIC or COMPRESSED row format: upgrade the table first."
+msgstr "Таблица использует %1$s / %2$s. Для высокопроизводительных индексов нужен InnoDB с форматом строк DYNAMIC или COMPRESSED: сначала обновите таблицу."
+
+#: includes/class-indexer.php:270
+#: includes/class-indexer.php:352
+msgid "Unknown table."
+msgstr "Неизвестная таблица."
+
+#. translators: %s: column name.
+#: includes/class-indexer.php:331
+#, php-format
+msgid "Column %s contains NULL values and cannot be part of the primary key. Clean them up first."
+msgstr "Столбец %s содержит значения NULL и не может входить в первичный ключ. Сначала очистите их."
