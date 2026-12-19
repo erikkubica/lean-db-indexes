@@ -1,0 +1,22 @@
+{
+    "name": "erikkubica/lean-db-indexes",
+    "description": "Adds high-performance keys to the WordPress and WooCommerce meta, posts, options, users and comments tables. Status, enable and revert per table, WP-CLI, survives core database upgrades.",
+    "type": "wordpress-plugin",
+    "version": "1.0.0",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Erik Kubica NetLime",
+            "homepage": "https://erik-kubica.dev"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "homepage": "https://github.com/erikkubica/lean-db-indexes",
+    "support": {
+        "issues": "https://github.com/erikkubica/lean-db-indexes/issues",
+        "source": "https://github.com/erikkubica/lean-db-indexes"
+    }
+}

@@ -1,0 +1,157 @@
+# Copyright (C) 2026 Erik Kubica
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T17:40:38+01:00\n"
+"Project-Id-Version: Lean DB Indexes 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/erikkubica/lean-db-indexes/issues\n"
+"X-Domain: lean-db-indexes\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: lean-db-indexes.php:3
+msgid "Lean DB Indexes"
+msgstr ""
+
+#. Description of the plugin
+#: lean-db-indexes.php:4
+msgid "Adds high-performance keys to the WordPress and WooCommerce meta, posts, options, users and comments tables. Status, enable and revert per table, WP-CLI, survives core database upgrades."
+msgstr ""
+
+#. Author of the plugin
+#: lean-db-indexes.php:8
+msgid "Erik Kubica NetLime"
+msgstr ""
+
+#: includes/class-admin.php:23
+#: includes/class-admin.php:127
+#: includes/class-admin.php:204
+msgid "Database indexes"
+msgstr ""
+
+#: includes/class-admin.php:34
+msgid "High-performance"
+msgstr ""
+
+#: includes/class-admin.php:35
+msgid "WordPress standard"
+msgstr ""
+
+#: includes/class-admin.php:36
+msgid "Custom / partial"
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:94
+#, php-format
+msgid "High-performance keys added in %s s."
+msgstr ""
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:96
+#, php-format
+msgid "Reverted to the standard keys in %s s."
+msgstr ""
+
+#. translators: %s: seconds.
+#: includes/class-admin.php:98
+#, php-format
+msgid "Converted to InnoDB / DYNAMIC in %s s."
+msgstr ""
+
+#. translators: %s: table names.
+#: includes/class-admin.php:112
+#, php-format
+msgid "Nothing to change: %s"
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "High-performance keys make meta, option and post lookups use better indexes. Each change runs as one ALTER TABLE per table and can be reverted to the WordPress standard keys at any time. Keys added by other plugins are left alone."
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Enable all"
+msgstr ""
+
+#: includes/class-admin.php:138
+msgid "Table"
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "Rows"
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Size"
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "Engine / format"
+msgstr ""
+
+#: includes/class-admin.php:142
+msgid "Keys"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Action"
+msgstr ""
+
+#: includes/class-admin.php:156
+msgid "Existing keys recognised, no change was needed."
+msgstr ""
+
+#: includes/class-admin.php:158
+msgid "Current keys"
+msgstr ""
+
+#: includes/class-admin.php:167
+msgid "Upgrade to InnoDB / DYNAMIC"
+msgstr ""
+
+#: includes/class-admin.php:169
+msgid "Revert to standard"
+msgstr ""
+
+#: includes/class-admin.php:171
+msgid "Enable"
+msgstr ""
+
+#. translators: %s: WP-CLI command.
+#: includes/class-admin.php:175
+#, php-format
+msgid "Large table: the change may take several minutes. Consider running %s instead."
+msgstr ""
+
+#. translators: %s: database server version.
+#: includes/class-indexer.php:183
+#, php-format
+msgid "High-performance keys need MySQL 5.7+ or MariaDB 10.3+ (this server: %s)."
+msgstr ""
+
+#. translators: 1: storage engine, 2: row format.
+#: includes/class-indexer.php:187
+#, php-format
+msgid "The table uses %1$s / %2$s. High-performance keys need InnoDB with the DYNAMIC or COMPRESSED row format: upgrade the table first."
+msgstr ""
+
+#: includes/class-indexer.php:270
+#: includes/class-indexer.php:352
+msgid "Unknown table."
+msgstr ""
+
+#. translators: %s: column name.
+#: includes/class-indexer.php:331
+#, php-format
+msgid "Column %s contains NULL values and cannot be part of the primary key. Clean them up first."
+msgstr ""
